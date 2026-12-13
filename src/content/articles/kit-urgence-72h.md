@@ -52,7 +52,7 @@ Les bonbonnes de 5 ou 10 litres en plastique alimentaire sont la solution la plu
 Les bouteilles plastiques du commerce fonctionnent très bien aussi. Date limite de consommation à surveiller — pas parce que l'eau "tourne" vraiment, mais parce que le plastique peut migrer dans l'eau avec le temps.
 
 **Les alternatives :**
-- **Pastilles de purification** (Micropur, Aquatabs) : permettent de rendre potable une eau de source ou de pluie. Efficaces contre bactéries et virus, moins contre les parasites. Compter 5 pastilles par litre traité selon les modèles.
+- **Pastilles de traitement de l’eau** : suivez la notice du produit pour connaître le volume d’eau à traiter et le temps de contact avant de boire.
 - **Filtre à eau portable type LifeStraw ou Sawyer Squeeze** : filtrent jusqu'à 1 000 litres avant d'être usagés. Un LifeStraw coûte une vingtaine d'euros et peut vous sauver la mise si vos réserves viennent à manquer.
 - **Filtre Berkey** pour la maison : plus cher (200 à 400 euros selon la taille), mais capable de filtrer eau de rivière, eau de pluie, eau du robinet contaminée. Un investissement si vous visez une vraie autonomie à long terme.
 

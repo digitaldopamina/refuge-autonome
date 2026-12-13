@@ -119,9 +119,9 @@ Votre stock d'eau est épuisé et la crise dure plus longtemps que prévu. Vous 
 
 ### La désinfection chimique
 
-**Pastilles de purification Micropur Forte** (1 pastille = 1 litre) : éliminent bactéries, virus et parasites (Giardia, Cryptosporidium). Temps de contact : 2 heures pour une action complète. Très efficaces, faciles à stocker (petite boîte hermétique).
+**Pastilles de traitement de l’eau** : suivez la notice du produit pour connaître le volume d’eau à traiter et le temps de contact avant de boire.
 
-**Aquatabs** : alternative aux Micropur, légèrement moins chers. Mêmes utilisations.
+**Aquatabs** : suivez également la notice du modèle choisi.
 
 **Eau de Javel** : comme expliqué plus haut, fonctionne très bien pour les bactéries et virus. Moins efficace contre Cryptosporidium qui résiste au chlore — pour ce parasite spécifique, la filtration est préférable.
 
